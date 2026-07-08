@@ -139,7 +139,7 @@ GET /notifications ──▶  NotificationController ──▶ NotificationServi
 | `PUT`  | `/api/tasks/{id}`    | Bearer | Update a task → publishes `task.updated` |
 | `DELETE` | `/api/tasks/{id}` | Bearer | Delete a task → publishes `task.deleted` |
 
-Swagger UI: **http://localhost:8080/swagger-ui.html**
+Swagger UI: http://localhost:8080/swagger-ui.html
 
 ### Notification Service API — port 8081
 
@@ -149,7 +149,7 @@ Swagger UI: **http://localhost:8080/swagger-ui.html**
 | `GET`  | `/api/notifications/unread-count`   | Bearer | Count for bell badge |
 | `PUT`  | `/api/notifications/read-all`       | Bearer | Mark all as read |
 
-Swagger UI: **http://localhost:8081/swagger-ui.html**
+Swagger UI: http://localhost:8081/swagger-ui.html
 
 ---
 
