@@ -2,6 +2,11 @@
   "name": "task-manager-frontend",
   "private": true,
   "version": "1.0.0",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AaronCx/taskflow.git"
+  },
   "type": "module",
   "scripts": {
     "dev": "vite",
